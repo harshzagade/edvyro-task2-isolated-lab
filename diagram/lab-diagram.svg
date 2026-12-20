@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+  <rect width="1000" height="560" fill="#ffffff"/>
+  <text x="500" y="55" text-anchor="middle" font-family="Arial" font-size="34" font-weight="bold" fill="#111111">Isolated Lab - My Laptop Only</text>
+  <rect x="90" y="110" width="820" height="300" rx="18" fill="#f4f6f8" stroke="#111111" stroke-width="3"/>
+  <text x="500" y="150" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#111111">My Laptop</text>
+  <rect x="150" y="210" width="280" height="120" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+  <text x="290" y="260" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#111111">Browser</text>
+  <text x="290" y="298" text-anchor="middle" font-family="Arial" font-size="20" fill="#444444">localhost:3000</text>
+  <line x1="430" y1="270" x2="560" y2="270" stroke="#111111" stroke-width="4"/>
+  <polygon points="560,270 538,258 538,282" fill="#111111"/>
+  <rect x="570" y="190" width="280" height="160" rx="14" fill="#ffffff" stroke="#16a34a" stroke-width="3"/>
+  <text x="710" y="240" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#111111">Docker</text>
+  <text x="710" y="282" text-anchor="middle" font-family="Arial" font-size="23" fill="#111111">OWASP Juice Shop</text>
+  <text x="710" y="316" text-anchor="middle" font-family="Arial" font-size="20" fill="#444444">port 3000, local only</text>
+  <text x="500" y="470" text-anchor="middle" font-family="Arial" font-size="24" fill="#b91c1c">X  No public website testing</text>
+  <text x="500" y="512" text-anchor="middle" font-family="Arial" font-size="24" fill="#b91c1c">X  No other person system testing</text>
+</svg>
