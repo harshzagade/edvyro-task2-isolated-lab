@@ -7,6 +7,6 @@
 - [x] Screenshot 2: Browser open at localhost:3000, Juice Shop home page
 - [x] Lab diagram made
 - [x] Rules of engagement signed by me
-- [ ] GitHub repo made and all files uploaded
-- [ ] Repo link checked in a private window
+- [x] GitHub repo made and all files uploaded
+- [x] Repo link checked in a private window
 - [ ] One repo link submitted in EdVyro Task 2
