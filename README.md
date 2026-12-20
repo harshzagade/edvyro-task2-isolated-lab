@@ -10,3 +10,17 @@ This repo has:
 - Finished steps in `checklist.md`
 
 I will test only this local lab. I will not test public websites or any system I do not own or control.
+
+## Lab diagram
+
+![Lab diagram](diagram/lab-diagram.svg)
+
+## Screenshots
+
+Docker container running:
+
+![Docker container running](screenshots/01-docker-container-running.png)
+
+Juice Shop home page at localhost:3000:
+
+![Juice Shop home page](screenshots/02-juice-shop-home.png)
